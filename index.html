@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio pribadi Rafael Laurent Wowiling - Informatics Engineering Student di Institut Teknologi PLN. Building digital experiences through code, creativity, and innovation." />
+  <title>Rafael.dev | Rafael Laurent Wowiling</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            navy: {
+              950: '#080D1A',
+              900: '#111A2E',
+            },
+            electric: '#3B82F6',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+
+<body class="bg-[#080D1A] text-slate-100 antialiased">
+  <div id="root"></div>
+
+  <!-- React 18, ReactDOM 18, HTM & Lucide Icons -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Data & Utilities -->
+  <script src="src/data/portfolioData.js"></script>
+  <script src="src/utils/useScrollReveal.js"></script>
+
+  <!-- Modular Components -->
+  <script src="src/components/Icons.js"></script>
+  <script src="src/components/Navbar.js"></script>
+  <script src="src/components/Hero.js"></script>
+  <script src="src/components/AboutBento.js"></script>
+  <script src="src/components/Skills.js"></script>
+  <script src="src/components/Projects.js"></script>
+  <script src="src/components/ProjectModal.js"></script>
+  <script src="src/components/Experience.js"></script>
+  <script src="src/components/Certificates.js"></script>
+  <script src="src/components/CertificateModal.js"></script>
+  <script src="src/components/Contact.js"></script>
+  <script src="src/components/Footer.js"></script>
+  <script src="src/components/BackToTop.js"></script>
+
+  <!-- Root App -->
+  <script src="src/App.js"></script>
+</body>
+
+</html>
