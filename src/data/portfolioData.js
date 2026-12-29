@@ -97,13 +97,13 @@ window.PORTFOLIO_DATA = {
     {
       id: 'pharmatrack',
       title: 'PharmaTrack',
-      subtitle: 'Website Manajemen Apotek',
+      subtitle: 'Manajemen Stok, Penjualan & Piutang Obat',
       description:
-        'Website manajemen apotek yang dirancang untuk membantu pengelolaan data obat, stok inventaris, serta alur operasional apotek secara terstruktur dan efisien.',
+        'Website manajemen apotek untuk pengelolaan stok obat, pencatatan penjualan, serta pemantauan piutang obat secara terstruktur dan efisien.',
       technologies: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
       featured: true,
       mockupType: 'pharmatrack',
-      liveUrl: 'http://127.0.0.1:8000/#dashboard',
+      liveUrl: 'https://pharmatrack-red.vercel.app/',
       repoUrl: 'https://github.com/faelwowiling-pixel',
       isPlaceholderLink: false,
     },
