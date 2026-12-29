@@ -265,6 +265,28 @@ window.PORTFOLIO_DATA = {
       image: 'assets/certificates/cert-portfolio-2025.png',
     },
     {
+      id: 'cert-mos-excel-2025',
+      title: 'Microsoft Office Specialist: Excel 2019 Associate',
+      issuer: 'Microsoft (Certiport)',
+      date: '26 Februari 2025',
+      issueDateSort: '2025-02-26',
+      credentialId: 'wLEJ9-FasQ',
+      description:
+        'Tersertifikasi sebagai Microsoft Office Specialist (MOS) Excel 2019 Associate dalam pengelolaan spreadsheet, rumus, analisis data, dan visualisasi tabel secara profesional.',
+      image: 'assets/certificates/cert-mos-excel-2025.png',
+    },
+    {
+      id: 'cert-dqlab-freeclass-2024',
+      title: 'Certificate of Appreciation: FREECLASS DQLab',
+      issuer: 'DQLab (Xeratic, UMN & Fakultas Telematika Energi ITPLN)',
+      date: '4 Oktober 2024',
+      issueDateSort: '2024-10-04',
+      credentialId: null,
+      description:
+        'Mengikuti program pelatihan FREECLASS DQLab (30 September – 4 Oktober 2024) sebagai pengenalan praktik pengolahan data dan dasar-dasar Data Science.',
+      image: 'assets/certificates/cert-dqlab-freeclass-2024.png',
+    },
+    {
       id: 'cert-dqlab-ai-2024',
       title: 'Guide to Learn R with AI at DQLab',
       issuer: 'DQLab (Xeratic & UMN)',
